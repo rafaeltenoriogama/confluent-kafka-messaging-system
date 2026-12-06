@@ -28,7 +28,3 @@ echo 'Hello, Kafka!' | docker compose exec -T kafka kafka-console-producer \
 To run the Python examples on the host, install `kafka-python` in a virtual environment. Run the movie example from the `producers/` directory so it can find its dataset. [Python producers](./producers/)
 
 Run `docker compose down` to stop the services.
-
-## Which project to use
-
-Use this project to try the Confluent image and run producers from your host. The Bitnami project combines Apache Kafka in KRaft mode with Zabbix and Grafana so you can practice messaging and monitoring in one environment.
