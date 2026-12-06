@@ -1,3 +1,5 @@
+![Readme Screen Page](./resources/readme_screenpage.png)
+
 # Confluent Kafka Messaging System
 
 A simple Docker Compose lab with Confluent Kafka, ZooKeeper, and Redpanda Console. You can start the broker, publish messages, and browse topics in a web interface. The repository includes Python producers for plain text and JSON, including a Studio Ghibli movie dataset.
